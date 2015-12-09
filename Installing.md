@@ -27,7 +27,7 @@ Head over to <a href="">Using PhamDB</a> to learn about the available features.
 
 # Linux
 
-PhamDB is distributed as a Docker image. You can 
+PhamDB is distributed as a Docker image. It is designed to be installed on a server, but can also be used locally.
 
 ## Command Line Installation
 
