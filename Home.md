@@ -6,4 +6,5 @@ PhamDB is a web application for creating and modifying Phamerator databases. Thi
 ### [[Get PhamDB for Mac OSX|Installing#windows-and-mac-osx]]
 ### [[Get PhamDB for Linux|Installing#linux]]
 
-## Using PhamDB
+## Help and Documentation
+### [[Using PhamDB|Using-PhamDB]]
