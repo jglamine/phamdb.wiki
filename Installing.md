@@ -23,4 +23,4 @@ PhamDB is distributed as a Docker image which runs on Linux. It was originally d
 #### 9. Congratulations, PhamDB is set up and ready to be used!
 
 ## Next steps
-Head over to <a href="">Using PhamDB</a> to learn how to use PhamDB.
+Head over to <a href="">Using PhamDB</a> to learn about the available features.
