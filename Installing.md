@@ -24,3 +24,28 @@ PhamDB is distributed as a Docker image which runs on Linux. It was originally d
 
 ## Next steps
 Head over to <a href="">Using PhamDB</a> to learn about the available features.
+
+# Linux
+
+PhamDB is distributed as a Docker image. You can 
+
+## Command Line Installation
+
+Use the following commands to download and run PhamDB:
+
+Download the image:
+
+    docker pull jglamine/phamdb:latest
+
+Create a directory to store the database in:
+
+    mkdir /home/<username>/phamdb
+
+Run the server as a daemon, set to start automatically when the server starts.
+
+    docker run -d --restart=always -p=80:80 -v /home/<username>/phamdb:/dockerdata jglamine/phamdb:latest
+
+You can now use PhamDB by visiting `localhost:80` with a web browser.
+
+## Next steps
+Head over to <a href="">Using PhamDB</a> to learn about the available features.
