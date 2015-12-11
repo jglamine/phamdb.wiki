@@ -12,14 +12,18 @@ PhamDB is distributed as a Docker image which runs on Linux. It was originally d
 ![](https://github.com/jglamine/phamdb/blob/master/img/installing-kitematic.png)
 
 #### 4. If prompted to 'Connect to Dockerhub', click "SKIP FOR NOW"
+![](https://github.com/jglamine/phamdb/blob/master/img/login-docker-hub.jpg)
 
 #### 5. Once Kitematic loads, search for 'PhamDB'
+![](https://github.com/jglamine/phamdb/blob/master/img/search-phamdb.png)
 
 #### 6. Click 'CREATE'
 
 #### 7. Wait for Kitematic to download and start PhamDB
+![](https://github.com/jglamine/phamdb/blob/master/img/kitematic-download-phamdb.png)
 
 #### 8. PhamDB is now running. Click the arrow next to "WEB PREVIEW" to open the PhamDB web interface in your browser
+![](https://github.com/jglamine/phamdb/blob/master/img/kitematic-launch-web.png)
 
 #### 9. Congratulations, PhamDB is set up and ready to be used!
 
