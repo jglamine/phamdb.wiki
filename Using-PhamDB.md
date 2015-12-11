@@ -46,27 +46,25 @@ At the bottom of the page is a summary which includes the number of organisms to
 
 ### Jobs
 
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/job-running.png)
 
 After clicking 'Create Database', PhamDB will show you a status page. Here you can see how long your job has been running and how much progress it has made.
 
-![]()
-
 If you only added a few phages, the job should only take a few seconds. However, creating and modifying Phamerator databases is computationally intensive and can take minutes, hours, or sometimes even days depending on how many genes are involved. To alleviate the logistical problems of long wait times, PhamDB provides a job queuing system so that you can run several jobs over night. You can even close your web browser while jobs are running.
 
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/jobs-list.png)
 
 When multiple jobs are queued, they will run one at a time.
 
 ## Connecting to your database with Phamerator
 
+![](https://github.com/jglamine/phamdb/blob/master/img/database-details.png)
+
 When the job is done, PhamDB will show a page with information about your database. Here you can download a backup of the database as well as genbank files for each phage.
 
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/screenshot-database.png)
 
 More importantly, this page provides information on connecting to your database with Phamerator.
-
-![]()
 
 This guide assumes that you already have Phamerator installed on your computer. If not, you can [download it here](http://phagesdb.org/Phamerator/faq/).
 
@@ -78,9 +76,9 @@ In order to view a database, Phamerator will need network access to the computer
 
 In the menu at the top of Phamerator, click "Edit", then "Preferences". Enter the server and database as listed on your database's PhamDB page.
 
-![]()
-![]()
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/phamerator-preferences.png)
+
+![](https://github.com/jglamine/phamdb/blob/master/img/phamerator.png)
 
 Phamerator will connect to PhamDB and download your database. You can now use your database with Phamerator!
 
