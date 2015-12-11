@@ -84,11 +84,11 @@ Phamerator will connect to PhamDB and download your database. You can now use yo
 
 If you want to restrict access to PhamDB, you can set a password. This will prevent people without the password from using PhamDB.
 
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/settings.png)
 
 To set a password, click on "Settings" on the upper right. Here you can set a password.
 
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/set-password.png)
 
 Note that anyone with access will be able to change or remove the password.
 
@@ -98,29 +98,21 @@ Note that anyone with access will be able to change or remove the password.
 
 The edit database page is nearly identical to the 'create database' page.
 
-![]()
-
 Remove phages from a database by unchecking them.
 
-![]()
-
 Upload new phages from genbank files.
-
-![]()
 
 Import phages from other databases by clicking the database, then the phage.
 
 A summary is shown at the bottom.
 
-![]()
-
 Click "Submit" to queue the job.
 
 ## Importing a database
 
-![]()
+![](https://github.com/jglamine/phamdb/blob/master/img/import-sql.png)
 
-You can import databases from SQL backups. This feature is provided for the convenience of advanced users, and is less robust than the "Create Database" page.
+You can import databases from SQL backups. This feature is provided for the convenience of advanced users, and is less robust than the "Create Database" page. Database imports are not queued as jobs. Rather, you must keep the browser open until the import is finished. Depending on the database size, this could take several minutes.
 
 Database backups created by PhamDB are fully supported. You can safely import databases which were previously downloaded from PhamDB. This can be used to, for example, create a copy of an existing database without having to re-compute phams.
 
