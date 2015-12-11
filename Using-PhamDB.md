@@ -7,16 +7,6 @@ PhamDB is a web application which provides a GUI for creating and managing [Pham
 - [Viewing your database with Phamerator]()
 - [Setting a password]()
 
-## Catalog of features
-
-- [The create database page]()
-- [The database details page]()
-- [The edit database page]()
-- [The import database page]()
-- [The jobs page]()
-- [The job details page]()
-- [The settings]()
-
 # Tutorials
 
 ## Creating your first database
@@ -47,7 +37,7 @@ After clicking 'Create Database', PhamDB will show you a status page. Here you c
 
 If you only added a few phages, the job should only take a few seconds. However, creating and modifying Phamerator databases is computationally intensive and can take minutes, hours, or sometimes even days depending on how many genes are involved. To alleviate the logistical problems of long wait times, PhamDB provides a job queuing system so that you can run several jobs over night. You can even close your web browser while jobs are running.
 
-### Connecting to your database with Phamerator
+## Connecting to your database with Phamerator
 
 When the job is done, PhamDB will show a page with information about your database. Here you can download a backup of the database as well as genbank files for each phage.
 
@@ -63,4 +53,12 @@ In order to view a database, Phamerator will need network access to the computer
 
 In the menu at the top of Phamerator, click "Edit", then "Preferences". Enter the server and database as listed on your database's PhamDB page.
 
-Phamerator will connect to PhamDB and download your database!
+Phamerator will connect to PhamDB and download your database. You can now use your database with Phamerator!
+
+## Setting a Password on PhamDB
+
+If you want to restrict access to PhamDB, you can set a password. This will prevent people without the password from using PhamDB.
+
+To set a password, click on "Settings" on the upper right. Here you can set a password.
+
+Note that anyone with access will be able to change or remove the password.
