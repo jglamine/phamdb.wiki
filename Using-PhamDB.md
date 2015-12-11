@@ -38,6 +38,8 @@ After clicking 'Create Database', PhamDB will show you a status page. Here you c
 
 If you only added a few phages, the job should only take a few seconds. However, creating and modifying Phamerator databases is computationally intensive and can take minutes, hours, or sometimes even days depending on how many genes are involved. To alleviate the logistical problems of long wait times, PhamDB provides a job queuing system so that you can run several jobs over night. You can even close your web browser while jobs are running.
 
+When multiple jobs are queued, they will run one at a time.
+
 ## Connecting to your database with Phamerator
 
 When the job is done, PhamDB will show a page with information about your database. Here you can download a backup of the database as well as genbank files for each phage.
@@ -65,6 +67,18 @@ To set a password, click on "Settings" on the upper right. Here you can set a pa
 Note that anyone with access will be able to change or remove the password.
 
 ## Editing a database
+
+The edit database page is nearly identical to the 'create database' page.
+
+Remove phages from a database by unchecking them.
+
+Upload new phages from genbank files.
+
+Import phages from other databases by clicking the database, then the phage.
+
+A summary is shown at the bottom.
+
+Click "Submit" to queue the job.
 
 ## Importing a database
 
