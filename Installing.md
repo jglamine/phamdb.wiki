@@ -9,7 +9,7 @@ PhamDB is distributed as a Docker image which runs on Linux. It was originally d
 #### 2. Once the Docker Toolbox is installed, launch Kitematic
 
 #### 3. Wait for Kitematic to finish it's initial setup
-[](https://github.com/jglamine/phamdb/blob/master/img/installing-kitematic.png)
+![](https://github.com/jglamine/phamdb/blob/master/img/installing-kitematic.png)
 
 #### 4. If prompted to 'Connect to Dockerhub', click "SKIP FOR NOW"
 
