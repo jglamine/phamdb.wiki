@@ -3,10 +3,10 @@ PhamDB is a web application which provides a GUI for creating and managing [Pham
 
 ## Tutorials
 
-- [Creating your first database]()
-- [Viewing your database with Phamerator]()
-- [Setting a password]()
-- [Editing a database]()
+- [[Creating your first database|]]
+- [[Connecting to your database with Phamerator|]]
+- [[Setting a Password on PhamDB|]]
+- [[Importing a database|]]
 
 # Tutorials
 
