@@ -50,7 +50,7 @@ Run the server as a daemon, set to start automatically when the server starts.
 
     docker run -d --restart=always -p=80:80 -v /home/<username>/phamdb:/dockerdata jglamine/phamdb:latest
 
-You can now use PhamDB by visiting <a href="http://localhost">http://localhost</a> or your server's IP address with a web browser.
+You can now use PhamDB by visiting your server's IP address with a web browser.
 
 ## Next steps
-Head over to <a href="">Using PhamDB</a> to learn about the available features.
+Head over to <a href="https://github.com/jglamine/phamdb/wiki/Using-PhamDB">Using PhamDB</a> to learn about the available features.
