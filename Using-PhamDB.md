@@ -16,3 +16,45 @@ PhamDB is a web application which provides a GUI for creating and managing [Pham
 - [The jobs page]()
 - [The job details page]()
 - [The settings]()
+
+# Tutorials
+
+## Creating your first database
+
+In the PhamDB toolbar, click "Create Database".
+
+Give your database a name, and optionally a description.
+
+Checking "Search Conserved Domain Database" will search for each gene in NCBI's conserved domain database. You can then use Phamerator to view conserved domains. Searching for conserved domains takes a very long time, so leave it unchecked for now.
+
+Now, it's time to upload your genbank files. Upload a file for each organism you would like to analyze. For now, just upload two or three phages to try it out.
+
+PhamDB will show a list of the files you have uploaded, along with the name and number of genes in each organism.
+
+If a file is invalid, PhamDB will show error messages detailing which lines in the file are problematic.
+
+If you change your mind about a file you uploaded, you can uncheck it to exclude it from the database.
+
+At the bottom of the page is a summary which includes the number of organisms to add.
+
+When you're ready, click "Create Database".
+
+This will queue the job for processing by PhamDB.
+
+### Jobs
+
+After clicking 'Create Database', PhamDB will show you a status page. Here you can see how long your job has been running and how much progress it has made.
+
+If you only added a few phages, the job should only take a few seconds. However, creating and modifying Phamerator databases is computationally intensive and can take minutes, hours, or sometimes even days depending on how many genes are involved. To alleviate the logistical problems of long wait times, PhamDB provides a job queuing system so that you can run several jobs over night. You can even close your web browser while jobs are running.
+
+### Connecting to your database with Phamerator
+
+When the job is done, PhamDB will show a page with information about your database. Here you can download a backup of the database as well as genbank files for each phage.
+
+More importantly, this page provides information on connecting to your database with Phamerator.
+
+This guide assumes that you already have Phamerator installed on your computer. If not, you can [download it here](http://phagesdb.org/Phamerator/faq/).
+
+In order to view a database, Phamerator will need network access to the computer running PhamDB. If you installed PhamDB using Kitematic and are running Phamerator in a virtual machine on the same computer, you will need to set up port forwarding on your Phamerator virtual machine so that it can access your PhamDB server.
+
+To test 
