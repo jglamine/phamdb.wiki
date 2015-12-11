@@ -28,7 +28,7 @@ PhamDB is distributed as a Docker image which runs on Linux. It was originally d
 #### 9. Congratulations, PhamDB is set up and ready to be used!
 
 ## Next steps
-Head over to <a href="">Using PhamDB</a> to learn about the available features.
+Head over to [[Using PhamDB|Using-PhamDB]] to learn about the available features.
 
 # Linux
 
@@ -53,4 +53,4 @@ Run the server as a daemon, set to start automatically when the server starts.
 You can now use PhamDB by visiting your server's IP address with a web browser.
 
 ## Next steps
-Head over to <a href="https://github.com/jglamine/phamdb/wiki/Using-PhamDB">Using PhamDB</a> to learn about the available features.
+Head over to <a href="Using-PhamDB">Using PhamDB</a> to learn about the available features.
