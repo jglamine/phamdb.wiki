@@ -12,11 +12,9 @@ PhamDB is a web application which provides a GUI for creating and managing [Pham
 
 ## Creating your first database
 
-In the PhamDB toolbar, click "Create Database".
+In the PhamDB toolbar, click "Create Database". Give your database a name, and optionally a description.
 
 ![](https://github.com/jglamine/phamdb/blob/master/img/create-database.png)
-
-Give your database a name, and optionally a description.
 
 ![](https://github.com/jglamine/phamdb/blob/master/img/create-database-name.png)
 
@@ -24,15 +22,11 @@ Checking "Search Conserved Domain Database" will search for each gene in NCBI's 
 
 ![](https://github.com/jglamine/phamdb/blob/master/img/conderved-domains.png)
 
-Now, it's time to upload your genbank files. Upload a file for each organism you would like to analyze. For now, just upload two or three phages to try it out.
+Now, it's time to upload your genbank files. Upload a file for each organism you would like to analyze. For now, just upload two or three phages to try it out. PhamDB will show a list of the files you have uploaded, along with the name and number of genes in each organism. If a file is invalid, PhamDB will show error messages detailing which lines in the file are problematic.
 
 ![](https://github.com/jglamine/phamdb/blob/master/img/upload-files.png)
 
-PhamDB will show a list of the files you have uploaded, along with the name and number of genes in each organism.
-
 ![](https://github.com/jglamine/phamdb/blob/master/img/valid-files.png)
-
-If a file is invalid, PhamDB will show error messages detailing which lines in the file are problematic.
 
 ![](https://github.com/jglamine/phamdb/blob/master/img/invalid-file.png)
 
