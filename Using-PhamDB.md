@@ -94,8 +94,6 @@ Note that anyone with access will be able to change or remove the password.
 
 ## Editing a database
 
-![]()
-
 The edit database page is nearly identical to the 'create database' page.
 
 Remove phages from a database by unchecking them.
