@@ -55,6 +55,12 @@ More importantly, this page provides information on connecting to your database 
 
 This guide assumes that you already have Phamerator installed on your computer. If not, you can [download it here](http://phagesdb.org/Phamerator/faq/).
 
-In order to view a database, Phamerator will need network access to the computer running PhamDB. If you installed PhamDB using Kitematic and are running Phamerator in a virtual machine on the same computer, you will need to set up port forwarding on your Phamerator virtual machine so that it can access your PhamDB server.
+#### Port forwarding
 
-To test 
+In order to view a database, Phamerator will need network access to the computer running PhamDB. If you installed PhamDB using Kitematic and are running Phamerator in a virtual machine on the same computer (the most common setup), you will need to set up port forwarding on your Phamerator virtual machine so that it can access your PhamDB server.
+
+#### Entering your database settings in Phamerator
+
+In Phamerator, click "Edit", then "Settings". Enter the server and database as listed on your database's PhamDB page.
+
+Phamerator will connect to PhamDB and download your database!
