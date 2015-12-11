@@ -61,6 +61,6 @@ In order to view a database, Phamerator will need network access to the computer
 
 #### Entering your database settings in Phamerator
 
-In Phamerator, click "Edit", then "Settings". Enter the server and database as listed on your database's PhamDB page.
+In the menu at the top of Phamerator, click "Edit", then "Preferences". Enter the server and database as listed on your database's PhamDB page.
 
 Phamerator will connect to PhamDB and download your database!
