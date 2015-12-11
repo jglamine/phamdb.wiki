@@ -6,6 +6,7 @@ PhamDB is a web application which provides a GUI for creating and managing [Pham
 - [Creating your first database]()
 - [Viewing your database with Phamerator]()
 - [Setting a password]()
+- [Editing a database]()
 
 # Tutorials
 
@@ -62,3 +63,13 @@ If you want to restrict access to PhamDB, you can set a password. This will prev
 To set a password, click on "Settings" on the upper right. Here you can set a password.
 
 Note that anyone with access will be able to change or remove the password.
+
+## Editing a database
+
+## Importing a database
+
+You can import databases from SQL backups. This feature is provided for the convenience of advanced users, and is less robust than the "Create Database" page.
+
+Database backups created by PhamDB are fully supported. You can safely import databases which were previously downloaded from PhamDB. This can be used to, for example, create a copy of an existing database without having to re-compute phams.
+
+Databases created by Phamerator have only limited support. You can import them, but you may encounter errors when editing them. This is because the database import tool does not do any phage validation, so it is possible to import databases with phages which PhamDB considers to be invalid.
