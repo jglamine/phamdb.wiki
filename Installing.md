@@ -27,7 +27,7 @@ PhamDB is distributed as a Docker image which runs on Linux. It was originally d
 
 #### 9. Congratulations, PhamDB is set up and ready to be used!
 
-The local PhamDB website is only available when Kitematic is running. If you restart your machine, you will need to start PhamDB in order to get back to your work. To this, open Kitematic and start the PhamDb container. Then click the arrow next to "WEB PREVIEW" to launch the PhamDB web interface.
+The local PhamDB website is only available when Kitematic is running. If you restart your machine, you will need to start PhamDB in order to get back to your work. To do this, open Kitematic and start the PhamDb container. Then click the arrow next to "WEB PREVIEW" to launch the PhamDB web interface.
 
 ## Next steps
 Head over to [[Using PhamDB|Using-PhamDB]] to learn about the available features.
